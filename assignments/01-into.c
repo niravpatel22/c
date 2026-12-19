@@ -1,4 +1,4 @@
-//C : POP (Functions-based==> Reusability)Procedure Oriented Programming 
+//C : POP (Functions-BASED==> Reusability)Procedure Oriented Programming 
 #include<stdio.h>
 //#:preprocessor : to call thi stdio.h file 
 //stdio.h ==> input(scanf()) and output(printf())
